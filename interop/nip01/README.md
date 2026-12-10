@@ -14,6 +14,6 @@ dotnet build interop/nip01/tests/Nip01Vectors.csproj -c Release --no-restore
 dotnet interop/nip01/tests/bin/Release/net10.0/Nip01Vectors.dll
 ```
 
-The checked-in vectors allow offline execution after restore. The BIP-340 subset retains only the index, public key, message, signature and expected verification result. BIP-340 declares the BSD-2-Clause license. [Upstream license declaration](https://github.com/bitcoin/bips/blob/200f9b26fe0a2f235a2af8b30c4be9f12f6bc9cb/bip-0340.mediawiki#copyright) · [Fixture notice](tests/BIP340-NOTICE.txt)
+The checked-in vectors allow offline execution after restore. The BIP-340 subset retains only the index, public key, message, signature and expected verification result. Upstream offers the vector data under BSD-2-Clause, MIT or CC0-1.0. This project selects BSD-2-Clause. [Upstream vector license](https://github.com/bitcoin/bips/blob/84a64ec1c6f39e3dd4ddc98a60a772340dd0c2ac/bip-0340.mediawiki#test-vectors-and-reference-code) · [Fixture notice](tests/BIP340-NOTICE.txt)
 
 To refresh the disposable Nostr examples, install the repository's locked Node dependencies and run `node interop/nip01/tests/generate-events.mjs`. This changes the random test key and recorded IDs.

@@ -1,6 +1,8 @@
 BIP-340, Schnorr Signatures for secp256k1
 Authors listed by upstream: Pieter Wuille, Jonas Nick, and Tim Ruffing.
-Upstream BIP license declaration: BSD-2-Clause.
+Vector license selected for this distribution: BSD-2-Clause.
+Upstream offers BSD-2-Clause, MIT or CC0-1.0 in the following section:
+https://github.com/bitcoin/bips/blob/84a64ec1c6f39e3dd4ddc98a60a772340dd0c2ac/bip-0340.mediawiki#test-vectors-and-reference-code
 Source of public verification data: bitcoin/bips, commit 200f9b26fe0a2f235a2af8b30c4be9f12f6bc9cb,
 bip-0340/test-vectors.csv. The JSON projection contains only verification inputs and expected results.
 

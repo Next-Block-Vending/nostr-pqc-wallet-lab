@@ -143,10 +143,10 @@ def tests(env, node, dotnet):
     print("Running Node tests, NIP-01 vectors and the loopback protocol suites.",file=sys.stderr,flush=True)
     tap = run([node,"--test","--test-reporter=tap","pilot.test.mjs","enrollment.test.mjs"],env)
     count = re.search(r"^# pass (\d+)\s*$",tap,re.MULTILINE)
-    if not count or int(count[1]) < 1 or not re.search(r"^# fail 0\s*$",tap,re.MULTILINE):
+    if not count or int(count[1]) < 9 or not re.search(r"^# fail 0\s*$",tap,re.MULTILINE):
         raise ValueError("Missing Node test results")
     vectors = json.loads(run([dotnet,VECTOR_DLL],env))
-    if vectors.get("bip340HashVectors") != 15 or vectors.get("independentlySignedNostrEvents") != 7 or not vectors.get("checkedStructureAndMutations"):
+    if vectors.get("bip340HashVectors") != 15 or vectors.get("independentlySignedNostrEvents") != 7 or vectors.get("directMalformedInputs", 0) < 14 or not vectors.get("checkedStructureAndMutations"):
         raise ValueError("Incomplete independent verifier vectors")
     scenarios = {}
     checks = [("verify.mjs",[],13),("pairing-model.mjs",[],17),("enrollment-lifecycle.mjs",[],8),

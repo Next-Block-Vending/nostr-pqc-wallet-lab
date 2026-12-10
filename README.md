@@ -4,7 +4,7 @@ Can a Nostr Wallet Connect client require post-quantum protection for a read-onl
 
 ## Build and run
 
-Start in the root of a fresh checkout on **Linux x64 or Windows x64**. Install the .NET 10 SDK, Node.js 24 with npm, and Python 3. The CI configuration pins the SDK to 10.0.405 and Node to 24.24.0. On Linux distributions that name the Python executable `python3`, use that name in the commands below. [Microsoft SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) · [Node.js 24](https://nodejs.org/dist/v24.24.0/)
+Start in the root of a fresh checkout on **Linux x64 or Windows x64**. Install the .NET 10 SDK, Node.js 24 with npm, Python 3 and `tar`. A minimal Linux image also needs the SDK's native dependencies, including ICU. The CI configuration pins the SDK to 10.0.405 and Node to 24.24.0. On Linux distributions that name the Python executable `python3`, use that name in the commands below. [Microsoft SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) · [Linux dependencies](https://learn.microsoft.com/en-us/dotnet/core/install/linux-scripted-manual#dependencies) · [Node.js 24](https://nodejs.org/dist/v24.24.0/)
 
 ```sh
 python verify.py
