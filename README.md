@@ -31,3 +31,7 @@ python verify.py --test-only --state-dir .verify
 The experiment retains the `nextblock-pilot-v1` wire identifier because it is covered by both signatures in the fixed vectors. It uses standard Nostr event IDs and outer signatures, and adds an ML-DSA-65 proof and a hybrid encrypted envelope. Ordinary NIP-47 clients do not negotiate this experimental profile. The NIP-04 comparison is a compatibility fixture. The protected path requires separate enrollment and an independently trusted current checkpoint. [NIP-01](https://github.com/nostr-protocol/nips/blob/master/01.md) · [NIP-47](https://github.com/nostr-protocol/nips/blob/master/47.md) · [BIP-340](https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki)
 
 The evidence covers a loopback `get_info` exchange. Payment authorization, production key custody, traffic metadata protection and independent cryptographic review are outside the scope of the tests. See the [dependency and source notes](THIRD-PARTY.md) for the components used in this experiment.
+
+## License
+
+The lab's original code is licensed under the GNU General Public License, version 3 only (SPDX identifier `GPL-3.0-only`). Third-party packages and the BIP-340 verification vectors retain their upstream licenses. [License text](LICENSE) and [third-party notices](THIRD-PARTY.md).

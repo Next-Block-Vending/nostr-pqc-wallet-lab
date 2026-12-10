@@ -13,5 +13,6 @@
     "@nostr-wot/pq": "1.0.0",
     "nostr-tools": "2.26.1"
   },
-  "description": "Loopback interoperability tests for an experimental post-quantum Nostr Wallet Connect profile"
+  "description": "Loopback interoperability tests for an experimental post-quantum Nostr Wallet Connect profile",
+  "license": "GPL-3.0-only"
 }
