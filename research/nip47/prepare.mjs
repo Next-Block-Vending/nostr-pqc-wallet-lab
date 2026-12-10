@@ -1,0 +1,20 @@
+import assert from 'node:assert/strict';
+import { spawnSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { join, resolve } from 'node:path';
+
+if (process.argv.length !== 3) throw Error('Usage: node research/nip47/prepare.mjs OUTPUT_DIRECTORY');
+const dest=resolve(process.argv[2]);
+mkdirSync(dest,{recursive:true});
+const release='https://registry.npmjs.org/@getalby/sdk/-/sdk-9.0.0.tgz';
+const res=await fetch(release,{redirect:'error',signal:AbortSignal.timeout(30000)});
+assert.equal(res.status,200);
+const bytes=Buffer.from(await res.arrayBuffer());
+assert.equal(createHash('sha512').update(bytes).digest('base64'),'lUepv1KWXVAuycHsl3qYMkgvwol1fgjjyPDKEfpeQ9soNN3nupf8YAX+mbldK+w+caGai3iXfykzFmT7kmSfBw==');
+const archive=join(dest,'sdk-9.0.0.tgz'); writeFileSync(archive,bytes);
+const child=spawnSync('tar',['-xzf',archive,'-C',dest,'package/dist/alby-sdk.umd.js','package/package.json'],{windowsHide:true});
+assert.equal(child.status,0);
+const bundle=join(dest,'package','dist','alby-sdk.umd.js');
+assert.equal(createHash('sha256').update(readFileSync(bundle)).digest('hex'),'647557b4282f8035a1156c30f52767fe559c649dacd247d37aa2daaf5afa8f56');
+console.log('Verified @getalby/sdk 9.0.0 browser bundle.');

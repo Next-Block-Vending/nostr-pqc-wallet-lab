@@ -1,0 +1,17 @@
+{
+  "name": "nostr-pqc-wallet-lab",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24.8.0"
+  },
+  "scripts": {
+    "test": "node --test pilot.test.mjs enrollment.test.mjs"
+  },
+  "dependencies": {
+    "@nostr-wot/pq": "1.0.0",
+    "nostr-tools": "2.26.1"
+  },
+  "description": "Loopback interoperability tests for an experimental post-quantum Nostr Wallet Connect profile"
+}

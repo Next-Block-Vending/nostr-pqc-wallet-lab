@@ -1,0 +1,146 @@
+[
+  {
+    "name": "empty",
+    "preimage": "[0,\"4c8a1ba062a74ebe9b7eebebad3e7e331c504407b193ebdb7306fa44562e54a9\",0,0,[],\"\"]",
+    "event": {
+      "created_at": 0,
+      "kind": 0,
+      "tags": [],
+      "content": "",
+      "pubkey": "4c8a1ba062a74ebe9b7eebebad3e7e331c504407b193ebdb7306fa44562e54a9",
+      "id": "4313e273a8808bfd8cf6fe990c46d783bef8c16204c88a52460bff09852709c6",
+      "sig": "e74d8a530d48357571676cca6a8f048fe0f41c4d703b7f53733d0dc1729a50e04f484d8eb7e0ed8f315e87e62f896c4187eed2235538837606bff165e5624404"
+    }
+  },
+  {
+    "name": "all JSON controls",
+    "preimage": "[0,\"4c8a1ba062a74ebe9b7eebebad3e7e331c504407b193ebdb7306fa44562e54a9\",1,1,[[\"alt\",\"\\u0000\\u0001\\u0002\\u0003\\u0004\\u0005\\u0006\\u0007\\b\\t\\n\\u000b\\f\\r\\u000e\\u000f\\u0010\\u0011\\u0012\\u0013\\u0014\\u0015\\u0016\\u0017\\u0018\\u0019\\u001a\\u001b\\u001c\\u001d\\u001e\\u001f\"]],\"\\u0000\\u0001\\u0002\\u0003\\u0004\\u0005\\u0006\\u0007\\b\\t\\n\\u000b\\f\\r\\u000e\\u000f\\u0010\\u0011\\u0012\\u0013\\u0014\\u0015\\u0016\\u0017\\u0018\\u0019\\u001a\\u001b\\u001c\\u001d\\u001e\\u001f\\\"\\\\/\"]",
+    "event": {
+      "created_at": 1,
+      "kind": 1,
+      "tags": [
+        [
+          "alt",
+          "\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b\f\r\u000e\u000f\u0010\u0011\u0012\u0013\u0014\u0015\u0016\u0017\u0018\u0019\u001a\u001b\u001c\u001d\u001e\u001f"
+        ]
+      ],
+      "content": "\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b\f\r\u000e\u000f\u0010\u0011\u0012\u0013\u0014\u0015\u0016\u0017\u0018\u0019\u001a\u001b\u001c\u001d\u001e\u001f\"\\/",
+      "pubkey": "4c8a1ba062a74ebe9b7eebebad3e7e331c504407b193ebdb7306fa44562e54a9",
+      "id": "26dcd6395d0502a4e93cd9b19544f779ca88522f855be5006493aa50e66d9347",
+      "sig": "b40821442f273b8eefe25db5c45c02b4617019cf26edde835f412259eb931d116b95e1392897968de3daf1cfb59c383f6b56fb6ba38365b3951b1682048c684a"
+    }
+  },
+  {
+    "name": "literal escapes and separators",
+    "preimage": "[0,\"4c8a1ba062a74ebe9b7eebebad3e7e331c504407b193ebdb7306fa44562e54a9\",123,1,[[\"t\",\"\\\\u2028\"],[\"t\",\" \"]],\"\\\\n \\\\t \\\\u2029 / <>&  \"]",
+    "event": {
+      "created_at": 123,
+      "kind": 1,
+      "tags": [
+        [
+          "t",
+          "\\u2028"
+        ],
+        [
+          "t",
+          " "
+        ]
+      ],
+      "content": "\\n \\t \\u2029 / <>&  ",
+      "pubkey": "4c8a1ba062a74ebe9b7eebebad3e7e331c504407b193ebdb7306fa44562e54a9",
+      "id": "562db71db4f1be7822019504def961467708660bfd9e8bf0e8497c883149c77a",
+      "sig": "86c59569527fc59a08d70bea1d919b91437be11ba10c4d2186a76039ce8f58730ff022ef155abf34f669ada3dd12a8d7a0012088617cb25a7d7ed24fe4f99d08"
+    }
+  },
+  {
+    "name": "precomposed",
+    "preimage": "[0,\"4c8a1ba062a74ebe9b7eebebad3e7e331c504407b193ebdb7306fa44562e54a9\",123,1,[],\"café\"]",
+    "event": {
+      "created_at": 123,
+      "kind": 1,
+      "tags": [],
+      "content": "café",
+      "pubkey": "4c8a1ba062a74ebe9b7eebebad3e7e331c504407b193ebdb7306fa44562e54a9",
+      "id": "e98200a411644756eb315e6a5a82054c1e0e00e87e5a458a8b84c0aeeb9a6c88",
+      "sig": "96b8c4d992f9a762dea45b340b3e1daca63551c0fcedcdb76b26c944c7da39c31dc1549998f8b3bf3b759ac9dd31d42b8e73176f9f18884073c0dfcff0819222"
+    }
+  },
+  {
+    "name": "decomposed",
+    "preimage": "[0,\"4c8a1ba062a74ebe9b7eebebad3e7e331c504407b193ebdb7306fa44562e54a9\",123,1,[],\"café\"]",
+    "event": {
+      "created_at": 123,
+      "kind": 1,
+      "tags": [],
+      "content": "café",
+      "pubkey": "4c8a1ba062a74ebe9b7eebebad3e7e331c504407b193ebdb7306fa44562e54a9",
+      "id": "150910de99d9862c4683a7280bad3b65351896a5d11bd2582f4546cb34d3a5be",
+      "sig": "097daab4b80c9cf6190bced18ed64973a394a9320ab0813aaa9308742b1c03a13210c0ecc06602ae90f3a52054aa52a0cc34ef6c6cd5ca22faaf859df40b3c69"
+    }
+  },
+  {
+    "name": "Unicode scalars",
+    "preimage": "[0,\"4c8a1ba062a74ebe9b7eebebad3e7e331c504407b193ebdb7306fa44562e54a9\",456,1,[[\"t\",\"天文\"],[\"t\",\"天文\"],[\"custom\"],[\"emoji\",\"👩🏽‍🔬\",\"☕️\",\"\"]],\"🌵‏􏿿\"]",
+    "event": {
+      "created_at": 456,
+      "kind": 1,
+      "tags": [
+        [
+          "t",
+          "天文"
+        ],
+        [
+          "t",
+          "天文"
+        ],
+        [
+          "custom"
+        ],
+        [
+          "emoji",
+          "👩🏽‍🔬",
+          "☕️",
+          ""
+        ]
+      ],
+      "content": "🌵‏􏿿",
+      "pubkey": "4c8a1ba062a74ebe9b7eebebad3e7e331c504407b193ebdb7306fa44562e54a9",
+      "id": "b526e1e743a59298e1fbf24b99263039af1a09d2890c9de437f9b7dc5e0b3a76",
+      "sig": "266575558e5f0b2c7c8feeb971118e7ff41b3670eb94097ccfd8a4af24ec2c4d7045e70b1167719a05b381bbf8723c35ab1d1d2f3bd2cabce74935a4f7ac67b3"
+    }
+  },
+  {
+    "name": "NIP-01 tag shapes",
+    "preimage": "[0,\"4c8a1ba062a74ebe9b7eebebad3e7e331c504407b193ebdb7306fa44562e54a9\",9007199254740991,65535,[[\"e\",\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"wss://example.invalid\",\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"],[\"p\",\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"wss://example.invalid\"],[\"a\",\"30023:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb:local\",\"wss://example.invalid\"],[\"alt\",\"descriptor\"]],\"local example\"]",
+    "event": {
+      "created_at": 9007199254740991,
+      "kind": 65535,
+      "tags": [
+        [
+          "e",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "wss://example.invalid",
+          "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        ],
+        [
+          "p",
+          "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "wss://example.invalid"
+        ],
+        [
+          "a",
+          "30023:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb:local",
+          "wss://example.invalid"
+        ],
+        [
+          "alt",
+          "descriptor"
+        ]
+      ],
+      "content": "local example",
+      "pubkey": "4c8a1ba062a74ebe9b7eebebad3e7e331c504407b193ebdb7306fa44562e54a9",
+      "id": "d11ad58760b1aeb7bf17a7b86032d161ed23cd6ed772573a6ae3f49ed1fb96b4",
+      "sig": "276b5023351d71c01ee7ed8692a88f5ad90cba21c5209644d264a511fe3904a70bf8a0794b02735eb368004925ad3c5be1a9cf6d4b48fe38d6ed203591920910"
+    }
+  }
+]
